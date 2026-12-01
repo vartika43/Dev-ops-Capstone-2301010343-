@@ -3,7 +3,7 @@
 Campus maintenance issues are often reported in chats or passed along verbally, with no straightforward way to check what happened afterward. CampusFix gives each report a ticket ID and a status that students can look up later.
 
 **Live demo:** https://campusfix-ik76.onrender.com  
-**Repository:** https://github.com/yyadav7988/campusfix
+**Repository:** [https://github.com/yyadav7988/campusfix](https://github.com/vartika43/Dev-ops-Capstone-2301010343-)
 
 ## The workflow
 
